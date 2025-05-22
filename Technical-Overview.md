@@ -32,8 +32,7 @@
 
 ### Architecture Overview
 
-![image.png](Technical%20Overview%201f581e8ff04080869c7fd8aa38fbd6ca/image.png)
-
+<img width="1036" alt="image" src="https://github.com/user-attachments/assets/fabeb86b-163c-4bdb-b471-5e3e7e74f4dc" />
 | **Component** | **Type** | **Role** | **Interacts With** | **Communication** |
 | --- | --- | --- | --- | --- |
 | **React App** | Frontend | Client-side UI rendered in browser | Spring Boot API (via Docker network) | HTTP (API Requests/Responses) |
