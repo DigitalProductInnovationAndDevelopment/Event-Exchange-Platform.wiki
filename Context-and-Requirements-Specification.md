@@ -120,7 +120,7 @@ The purpose of this system is to facilitate employee matching at company events 
 
 ### **Data Model**
 
-![UMLClassDiagram.png](Context%20and%20Requirements%20Specification%201f581e8ff040804c85a9dd9cf44a349b/UMLClassDiagram.png)
+![UMLClassDiagram](https://github.com/user-attachments/assets/86983eee-d1e1-4575-9c97-60ffdf9be4b8)
 
 ---
 
