@@ -1,5 +1,3 @@
-# Context and Requirements Specification
-
 ## Context Specification
 
 ### **Project Scope**
