@@ -35,8 +35,7 @@ This project aims to develop an innovative event seating tool that automates opt
 | **Stakeholder** | **Description** | **Interests** | **Additional Information** |
 | --- | --- | --- | --- |
 | **Event Organizers (Anne Zülke)** | Staff responsible for planning and executing internal events | Efficiently create diverse and engaging seating/pairing arrangements; save time | Primary users of the tool; provide input data and constraints. Ensures strategic alignment with company goals |
-| **System Administrators 
-(Stefan Haas)** | Maintains infrastructure and systems hosting the tool | Reliable, secure, and maintainable application integration | Handles deployment, access control, and updates |
+| **System Administrators (Stefan Haas)** | Maintains infrastructure and systems hosting the tool | Reliable, secure, and maintainable application integration | Handles deployment, access control, and updates |
 | **Employees / Event Participants** | All Itestra employees participating in events | Meet new colleagues, engage in diverse conversations, and feel more connected | Indirect users; profiles and preferences are used by the system |
 
 ### Domain Model
