@@ -121,8 +121,8 @@ As an Event Organizer, I want the system to track and manage historical match da
 User Story 1: Store Match History
 As a system, I want to automatically store who has been matched with whom in each event and round, so that historical match data is available for future pairing decisions.
 Acceptance Criteria:
-•	The system stores match data after each round/event.
-•	Match data includes participant IDs and event/round timestamps.
+* The system stores match data after each round/event.
+* Match data includes participant IDs and event/round timestamps.
 User Story 2: View Match History
 As an Event Organizer, I want to view historical match data for any past event, so that I can analyze patterns or verify past connections.
 Acceptance Criteria:
