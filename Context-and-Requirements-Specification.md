@@ -116,7 +116,7 @@ The purpose of this system is to facilitate employee matching at company events 
     
 
 
-### EPIC: Past Events Management
+### EPIC: Past Event Management
 
 **Description:**
 As an **Event Organizer**, I want the system to **track and manage historical match data** across events and rounds, so that participants can be paired with new people — improving networking opportunities and avoiding repeat connections.
