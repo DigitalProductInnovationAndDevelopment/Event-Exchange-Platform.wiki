@@ -115,30 +115,32 @@ The purpose of this system is to facilitate employee matching at company events 
     - The Event Organizer can view past matching data if needed.
     
 
-EPIC: Past Events Management
-Description:
+### EPIC: Past Events Management
+
+**Description:**
+
 As an Event Organizer, I want the system to track and manage historical match data across events and rounds so that participants can be paired with new people, improving networking opportunities and avoiding repeat connections.
-* User Story 1: Store Match History
+- **User Story 1: Store Match History**
 As a system, I want to automatically store who has been matched with whom in each event and round, so that historical match data is available for future pairing decisions.
 Acceptance Criteria:
     - The system stores match data after each round/event.
     - Match data includes participant IDs and event/round timestamps.
-* User Story 2: View Match History
+- **User Story 2: View Match History**
 As an Event Organizer, I want to view historical match data for any past event, so that I can analyze patterns or verify past connections.
 Acceptance Criteria:
     - A dashboard or report lists matches by event and round.
     - Matches can be filtered by participant or event.
-* User Story 3: Prevent Repeat Matches
+- **User Story 3: Prevent Repeat Matches**
 As an Event Organizer, I want the matching algorithm to avoid pairing people who have met in past events, so that new connections are prioritized.
 Acceptance Criteria:
     - The matching logic references stored match history.
     - Repeat pairings are only allowed if no alternative matches exist.
-* User Story 4: Export Match History
+- **User Story 4: Export Match History**
 As an Event Organizer, I want to export match history to a file (e.g., CSV or Excel), so that I can share or archive the data externally.
 Acceptance Criteria:
     - Export includes participant names, event/round details, and match timestamps.
     - Export is downloadable from the admin interface.
-* User Story 5: Delete or Anonymize Old Match Data
+- **User Story 5: Delete or Anonymize Old Match Data**
 As an Event Manager/System Administrator, I want to delete or anonymize old match history after a certain period, so that we comply with data retention policies and privacy requirements.
 Acceptance Criteria:
     - A setting allows configuration of data retention duration.
