@@ -1,4 +1,3 @@
-# Technical Overview
 
 ## Project Overview
 
@@ -96,16 +95,6 @@
 - All containerized via `docker-compose` for local development
 
 ✅ *PostgreSQL chosen for flexibility, maturity, and robust relational support.*
-
----
-
-### DevOps / Infrastructure
-
-| Category | Technology / Tool | Justification / Notes |
-| --- | --- | --- |
-| CI/CD Pipeline | GitHub Actions | Automating tests and deployments |
-| Containerization | Docker | Consistent environment and portability across dev and prod |
-| Environment Management | .env + Docker compose | Easy switching between environments, local-friendly setup |
 
 ---
 
