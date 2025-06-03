@@ -88,7 +88,7 @@
 | Access Layer | JPA + Hibernate | Standard ORM in Spring Boot, good DX |
 | Data Model Approach | Relational (3NF) | Structured, normalized design, entity relationships via foreign keys |
 
-### 🧩 Data Modeling Notes
+### 💾 Data Modeling Notes
 
 - Entities are defined in the backend as JPA models
 - Typical relationships: `OneToMany`, `ManyToOne`, `OneToOne`
