@@ -112,7 +112,8 @@ The purpose of this system is to facilitate employee matching at company events 
         - System survives reboots.
 
 - **Epic 2: EVENT MANAGEMENT**
-As an Event Organizer, I want to be able to manage all information regarding upcoming events. This includes creating, editing and deleting event information such as the event type, event date, event location, maximum number of participants of an event and available tables with the number of associated seats.
+
+     As an Event Organizer, I want to be able to manage all information regarding upcoming events. This includes creating, editing and deleting event information such as the event type, event date, event location, maximum number of participants of an event and available tables with the number of associated seats.
     - **User Story 2.1: Create New Event**
     As an Event Organizer, I want to create new events together with associated information such as the event type, event date, event location, the maximum number of participants of an event and data regarding tables/seats.
         
