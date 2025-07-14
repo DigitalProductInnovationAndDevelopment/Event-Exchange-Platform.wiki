@@ -1,6 +1,6 @@
 ## Overview
 
-The itestra Event Seating Planner is a full-stack web application designed to support the organization of company team-building dinner events. It helps event planners manage employees, create events, and generate optimized seating arrangements based on layout and participant preferences.
+The itestra Event-Exchange-Platform is a web application designed to support the organisation of internal company events. It helps event organisers to create events, manage employees, adjust event participants, and automatically generate optimal seat allocations.
 
 ## Key Features
 
