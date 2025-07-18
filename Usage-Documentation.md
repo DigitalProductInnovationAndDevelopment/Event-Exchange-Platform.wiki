@@ -16,6 +16,10 @@ The itestra Event-Exchange-Platform is a web application designed to support the
 
 ## Getting Started
 
+You can access the Event-Exchange-Platform at:
+⁠https://digitalproductinnovationanddevelopment.github.io/Event-Exchange-Platform/login 
+
+
 ### 1. Access the Dashboard
 
 Upon logging in, you will be taken to the Event Management Dashboard. This page provides a summary of:
