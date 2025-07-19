@@ -1,8 +1,6 @@
 This page documents test cases for validating the core features of the **Event Exchange Platform**. These cover login, dashboard, event handling, participant management, seat layout, seat allocation, and employee data. Use the empty columns for actual test execution tracking.
 
----
 
-## Test Case Table
 
 | Test Case ID | Module | Test Description | Expected Result | Actual Results | Status |
 |--------------|--------|------------------|------------------|----------------|--------|
