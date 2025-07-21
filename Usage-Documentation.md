@@ -58,7 +58,7 @@ Select **Manage Seat Layout** for any event:
 ### 5. Allocate Seats
 
 Click **Manage Seat Allocation**:
-* Drag employees into chairs manually or use the **Generate** button to assign automatically.
+* Click and assign chairs to employees manually or use the **Generate** button to assign automatically.
 * The system supports smart allocation based on available seats and table layout.
 * Save and export the final seating plan.
 
