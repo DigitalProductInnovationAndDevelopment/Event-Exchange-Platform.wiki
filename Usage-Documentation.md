@@ -30,7 +30,7 @@ After logging in, you will be taken to the **Event Management Dashboard**, which
 
 ---
 
-### 2. Creating a New Event
+### 2. Creating a New Event ( Only by users with ADMIN role )
 
 Navigate to the **Events** page and click on `+ Create Event`. Fill in the required event information:
 
@@ -51,11 +51,23 @@ Click `Create Event` to save the event.
 On the **Events** page, you can:
 - View **Upcoming** and **Past Events**
 - Search or filter by event name, type, or date
-- Click `View` to access the full event details
+- Click `View` to access the event details
+
+Notes:
+
+- Users with **ADMIN** role can view all events along with **all** event details.
+- Users with **EMPLOYEE** and **PARTNER** roles can view all events and their details, **except**:
+  1. Admin-specific notes
+  2. Dietary preference details
+- Users with the **VISITOR** role can **only** see the event that they are participating in and its details **except**:
+  1. Admin-specific notes
+  2. Dietary preference details
+  3. Participant names and exact seat assignments
+
 
 ---
 
-### 4. Managing Participants
+### 4. Managing Participants ( Only by users with ADMIN role )
 
 Within an event, click on **Manage Participants** to:
 - Add participants manually or import a list
@@ -69,7 +81,7 @@ The table displays:
 
 ---
 
-### 5. Designing the Seat Layout
+### 5. Designing the Seat Layout ( Only by users with ADMIN role )
 
 Click **Manage Seat Allocation** to enter the seating layout editor:
 
@@ -83,7 +95,7 @@ Click **Manage Seat Allocation** to enter the seating layout editor:
 
 ---
 
-### 6. Allocating Seats Automatically
+### 6. Allocating Seats Automatically ( Only by users with ADMIN role )
 
 In the seat layout editor:
 
@@ -94,7 +106,7 @@ In the seat layout editor:
 
 ---
 
-### 7. Managing Dietary Preferences
+### 7. Managing Dietary Preferences ( Only visible to users with ADMIN role )
 
 The system aggregates and displays dietary combinations automatically:
 
@@ -115,7 +127,7 @@ All exports are available in common file formats for printing or logistics.
 
 ---
 
-### 9. Managing Employees
+### 9. Managing Employees ( Only by users with ADMIN role )
 
 Click on the **Employees** tab from the sidebar:
 
