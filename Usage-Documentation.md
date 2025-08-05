@@ -1,4 +1,4 @@
-# 📘 Usage Documentation — itestra Event Exchange Platform 
+
 
 ## Overview
 
