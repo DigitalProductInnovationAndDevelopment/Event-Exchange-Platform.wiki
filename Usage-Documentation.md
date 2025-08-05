@@ -115,13 +115,14 @@ The system aggregates and displays dietary combinations automatically:
 
 ---
 
-### 8. Exporting Data
+### 8. Exporting Data ( Only visible to users with ADMIN role )
 
 From the event detail page, you can export:
 
-- **Participant List**: Names, emails, and guest counts
+- **Participant List**: Names, emails, and guest counts 
 - **Dietary Preferences**: Aggregated preferences for catering
 - **Seating Plan**: Final table and chair assignments
+- **Seating Plan**: EMPLOYEE, PARTNER and VISITORS can only see the layout without chair assignments
 
 All exports are available in common file formats for printing or logistics.
 
